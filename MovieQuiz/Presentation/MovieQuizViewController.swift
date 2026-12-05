@@ -56,6 +56,10 @@ final class MovieQuizViewController: UIViewController, QuestionFactoryDelegate {
         imageView.layer.borderColor = UIColor.clear.cgColor
     }
     func show(quiz result: QuizResultsViewModel) {
+        statisticService.store(
+            correct: correctAnswers,
+            total: 10
+        )
         let message = """
             \(result.text)
             Количество сыгранных игр: \(statisticService.gamesCount)
@@ -111,7 +115,7 @@ final class MovieQuizViewController: UIViewController, QuestionFactoryDelegate {
             if currentQuestionIndex == questionsAmount - 1 {
                 let text = correctAnswers == questionsAmount ?
                 "Поздравляем, вы ответили на 10 из 10!" :
-                "Вы ответили на \(correctAnswers) из 10, попробуйте ещё раз!"
+                "Вы ответили на \(correctAnswers) / 10, попробуйте ещё раз!"
                 let viewModel = QuizResultsViewModel(
                     title: "Этот раунд окончен!",
                     text: text,
