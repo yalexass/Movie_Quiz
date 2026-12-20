@@ -16,6 +16,9 @@
 		AD5EE5DE284D7887003966EF /* UIColor+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5EE5DD284D7887003966EF /* UIColor+Extensions.swift */; };
 		AD77F5742857F8810062FB14 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD77F5732857F8810062FB14 /* Date+Extensions.swift */; };
 		AD7AFA552836189F00399704 /* Array+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD7AFA542836189F00399704 /* Array+Extensions.swift */; };
+		C250047530D54CF3009D3C35 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C250047430D54CF3009D3C35 /* NetworkClient.swift */; };
+		C250047730D54F20009D3C35 /* MostPopularMovies.swift in Sources */ = {isa = PBXBuildFile; fileRef = C250047630D54F20009D3C35 /* MostPopularMovies.swift */; };
+		C250047930D54FB3009D3C35 /* MoviesLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C250047830D54FB3009D3C35 /* MoviesLoader.swift */; };
 		C25BCAF830BEF7800056F387 /* QuestionFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25BCAF730BEF7800056F387 /* QuestionFactory.swift */; };
 		C25BCAFC30BEFB140056F387 /* QuizStepViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25BCAFB30BEFB140056F387 /* QuizStepViewModel.swift */; };
 		C25BCAFE30BEFB2A0056F387 /* QuizResultsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25BCAFD30BEFB2A0056F387 /* QuizResultsViewModel.swift */; };
@@ -43,6 +46,9 @@
 		AD5EE5DD284D7887003966EF /* UIColor+Extensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIColor+Extensions.swift"; sourceTree = "<group>"; };
 		AD77F5732857F8810062FB14 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
 		AD7AFA542836189F00399704 /* Array+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+Extensions.swift"; sourceTree = "<group>"; };
+		C250047430D54CF3009D3C35 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		C250047630D54F20009D3C35 /* MostPopularMovies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostPopularMovies.swift; sourceTree = "<group>"; };
+		C250047830D54FB3009D3C35 /* MoviesLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesLoader.swift; sourceTree = "<group>"; };
 		C25BCAF730BEF7800056F387 /* QuestionFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionFactory.swift; sourceTree = "<group>"; };
 		C25BCAFB30BEFB140056F387 /* QuizStepViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizStepViewModel.swift; sourceTree = "<group>"; };
 		C25BCAFD30BEFB2A0056F387 /* QuizResultsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizResultsViewModel.swift; sourceTree = "<group>"; };
@@ -138,6 +144,8 @@
 				C25BCB0630C312B30056F387 /* QuestionFactoryDelegate.swift */,
 				C25BCB1030C3483B0056F387 /* StatisticServiceProtocol.swift */,
 				C25BCB1630C354120056F387 /* StatisticService.swift */,
+				C250047430D54CF3009D3C35 /* NetworkClient.swift */,
+				C250047830D54FB3009D3C35 /* MoviesLoader.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -150,6 +158,7 @@
 				C25BCAFF30BEFB390056F387 /* QuizQuestion.swift */,
 				C25BCB0A30C323100056F387 /* AlertModel.swift */,
 				C25BCB1430C34D790056F387 /* GameResult.swift */,
+				C250047630D54F20009D3C35 /* MostPopularMovies.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -238,10 +247,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				AD5EE5DE284D7887003966EF /* UIColor+Extensions.swift in Sources */,
+				C250047730D54F20009D3C35 /* MostPopularMovies.swift in Sources */,
 				C25BCB0D30C323330056F387 /* AlertPresenter.swift in Sources */,
 				C25BCB0B30C323100056F387 /* AlertModel.swift in Sources */,
 				AD7AFA552836189F00399704 /* Array+Extensions.swift in Sources */,
 				C25BCB1530C34D790056F387 /* GameResult.swift in Sources */,
+				C250047530D54CF3009D3C35 /* NetworkClient.swift in Sources */,
+				C250047930D54FB3009D3C35 /* MoviesLoader.swift in Sources */,
 				C25BCB0230C311680056F387 /* QuestionFactoryProtocol.swift in Sources */,
 				C25BCB0730C312B30056F387 /* QuestionFactoryDelegate.swift in Sources */,
 				AD1ABAB62831907B00B3E448 /* MovieQuizViewController.swift in Sources */,

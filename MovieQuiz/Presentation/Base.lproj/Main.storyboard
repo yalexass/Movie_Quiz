@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
     <device id="retina6_54" orientation="portrait" appearance="dark"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
         <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
@@ -26,7 +26,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="neq-RC-AiN">
-                                <rect key="frame" x="20" y="126" width="380" height="774"/>
+                                <rect key="frame" x="20" y="58" width="380" height="814"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ljb-cJ-JZH">
                                         <rect key="frame" x="0.0" y="0.0" width="380" height="30"/>
@@ -61,14 +61,17 @@
                                             <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBOunds" value="YES"/>
                                         </userDefinedRuntimeAttributes>
                                     </imageView>
+                                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="6nb-8G-Ifu">
+                                        <rect key="frame" x="0.0" y="640" width="380" height="20"/>
+                                    </activityIndicatorView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Рейтинг этого фильма меньше чем 6?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ey5-2W-ZmJ">
-                                        <rect key="frame" x="0.0" y="640" width="380" height="54"/>
+                                        <rect key="frame" x="0.0" y="680" width="380" height="54"/>
                                         <fontDescription key="fontDescription" name="YSDisplay-Bold" family="YS Display" pointSize="23"/>
                                         <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="K6D-72-N53">
-                                        <rect key="frame" x="0.0" y="714" width="380" height="60"/>
+                                        <rect key="frame" x="0.0" y="754" width="380" height="60"/>
                                         <subviews>
                                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vqE-oy-Z9Y">
                                                 <rect key="frame" x="0.0" y="0.0" width="180" height="60"/>
@@ -129,6 +132,10 @@
                                         </subviews>
                                     </stackView>
                                 </subviews>
+                                <constraints>
+                                    <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerX" secondItem="neq-RC-AiN" secondAttribute="centerX" id="hEC-dn-HFV"/>
+                                    <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerY" secondItem="neq-RC-AiN" secondAttribute="centerY" id="ziJ-as-Bg7"/>
+                                </constraints>
                             </stackView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
@@ -141,6 +148,7 @@
                         </constraints>
                     </view>
                     <connections>
+                        <outlet property="activityIndicator" destination="6nb-8G-Ifu" id="bH4-mP-Q2a"/>
                         <outlet property="counterLabel" destination="0cD-pG-loO" id="WMZ-94-apG"/>
                         <outlet property="imageView" destination="hhj-hU-7KG" id="TLO-qc-3cJ"/>
                         <outlet property="textLabel" destination="Ey5-2W-ZmJ" id="KxJ-Ai-fj0"/>
