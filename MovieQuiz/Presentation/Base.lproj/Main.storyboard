@@ -26,7 +26,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="neq-RC-AiN">
-                                <rect key="frame" x="20" y="58" width="380" height="814"/>
+                                <rect key="frame" x="20" y="58" width="380" height="820"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ljb-cJ-JZH">
                                         <rect key="frame" x="0.0" y="0.0" width="380" height="30"/>
@@ -61,17 +61,14 @@
                                             <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBOunds" value="YES"/>
                                         </userDefinedRuntimeAttributes>
                                     </imageView>
-                                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="6nb-8G-Ifu">
-                                        <rect key="frame" x="0.0" y="640" width="380" height="20"/>
-                                    </activityIndicatorView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Рейтинг этого фильма меньше чем 6?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ey5-2W-ZmJ">
-                                        <rect key="frame" x="0.0" y="680" width="380" height="54"/>
+                                        <rect key="frame" x="0.0" y="680" width="380" height="60"/>
                                         <fontDescription key="fontDescription" name="YSDisplay-Bold" family="YS Display" pointSize="23"/>
                                         <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="K6D-72-N53">
-                                        <rect key="frame" x="0.0" y="754" width="380" height="60"/>
+                                        <rect key="frame" x="0.0" y="760" width="380" height="60"/>
                                         <subviews>
                                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vqE-oy-Z9Y">
                                                 <rect key="frame" x="0.0" y="0.0" width="180" height="60"/>
@@ -132,15 +129,16 @@
                                         </subviews>
                                     </stackView>
                                 </subviews>
-                                <constraints>
-                                    <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerX" secondItem="neq-RC-AiN" secondAttribute="centerX" id="hEC-dn-HFV"/>
-                                    <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerY" secondItem="neq-RC-AiN" secondAttribute="centerY" id="ziJ-as-Bg7"/>
-                                </constraints>
                             </stackView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="6nb-8G-Ifu">
+                                <rect key="frame" x="200" y="446" width="20" height="20"/>
+                            </activityIndicatorView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" name="Color"/>
                         <constraints>
+                            <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="center-indicator-x"/>
+                            <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="center-indicator-y"/>
                             <constraint firstItem="neq-RC-AiN" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="Vzt-54-aZ7"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="top" secondItem="neq-RC-AiN" secondAttribute="top" constant="10" id="Ype-uV-rVh"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="neq-RC-AiN" secondAttribute="bottom" id="fmZ-1G-8T2"/>
