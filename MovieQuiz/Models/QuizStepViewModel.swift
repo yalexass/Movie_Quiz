@@ -1,6 +1,6 @@
 
 
-
+import Foundation
 import UIKit
 struct QuizStepViewModel {
     let image: UIImage

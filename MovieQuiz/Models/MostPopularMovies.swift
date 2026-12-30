@@ -1,38 +1,30 @@
-
 import Foundation
-struct MostPopularMovies: Codable {
-    let errorMessage: String
-    let items: [MostPopularMovie]
+
+struct MoviesAPIResponse: Decodable {
+    let success: Bool
+    let errorMessage: String?
+    let items: [MostPopularMovie]?
 }
 
-struct MostPopularMovie: Codable {
+struct MostPopularMovie: Decodable {
     let title: String
     let rating: String
     let imageURL: URL
-    
+
     var resizedImageURL: URL {
-            let urlString = imageURL.absoluteString
-            let imageUrlString = urlString.components(separatedBy: "._")[0] + "._V0_UX600_.jpg"
-            
-            // пытаемся создать новый адрес, если не получается возвращаем старый
-            guard let newURL = URL(string: imageUrlString) else {
-                return imageURL
-            }
-            
-            return newURL
+        let urlString = imageURL.absoluteString
+        let imageURLString = urlString.components(separatedBy: "._")[0] + "._V0_UX600_.jpg"
+
+        guard let resizedURL = URL(string: imageURLString) else {
+            return imageURL
         }
-        
-        private enum CodingKeys : String, CodingKey {
-            case title = "fullTitle"
-            case rating = "imDbRating"
-            case imageURL = "image"
-        }
+
+        return resizedURL
     }
 
     private enum CodingKeys: String, CodingKey {
-    case title = "fullTitle"
-    case rating = "imDbRating"
-    case imageURL = "image"
+        case title = "fullTitle"
+        case rating = "imDbRating"
+        case imageURL = "image"
     }
-
-
+}
