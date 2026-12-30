@@ -51,6 +51,7 @@
                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="hhj-hU-7KG">
                                         <rect key="frame" x="0.0" y="50" width="380" height="570"/>
                                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <accessibility key="accessibilityConfiguration" identifier="Poster"/>
                                         <constraints>
                                             <constraint firstAttribute="width" secondItem="hhj-hU-7KG" secondAttribute="height" multiplier="2:3" id="17C-WD-uUE"/>
                                         </constraints>
@@ -62,7 +63,7 @@
                                         </userDefinedRuntimeAttributes>
                                     </imageView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Рейтинг этого фильма меньше чем 6?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ey5-2W-ZmJ">
-                                        <rect key="frame" x="0.0" y="680" width="380" height="60"/>
+                                        <rect key="frame" x="0.0" y="640" width="380" height="100"/>
                                         <fontDescription key="fontDescription" name="YSDisplay-Bold" family="YS Display" pointSize="23"/>
                                         <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <nil key="highlightedColor"/>
@@ -88,6 +89,7 @@
                                                     </button>
                                                 </subviews>
                                                 <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <accessibility key="accessibilityConfiguration" identifier="No"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="60" id="qHC-qH-Y2E"/>
                                                 </constraints>
@@ -116,6 +118,7 @@
                                                     </button>
                                                 </subviews>
                                                 <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <accessibility key="accessibilityConfiguration" identifier="Yes"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="60" id="wzF-0t-YvB"/>
                                                 </constraints>
@@ -137,10 +140,10 @@
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" name="Color"/>
                         <constraints>
-                            <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="center-indicator-x"/>
-                            <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="center-indicator-y"/>
                             <constraint firstItem="neq-RC-AiN" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="Vzt-54-aZ7"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="top" secondItem="neq-RC-AiN" secondAttribute="top" constant="10" id="Ype-uV-rVh"/>
+                            <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="center-indicator-x"/>
+                            <constraint firstItem="6nb-8G-Ifu" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="center-indicator-y"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="neq-RC-AiN" secondAttribute="bottom" id="fmZ-1G-8T2"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="neq-RC-AiN" secondAttribute="trailing" constant="20" id="uYF-cQ-Irg"/>
                         </constraints>
